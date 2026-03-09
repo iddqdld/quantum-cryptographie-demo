@@ -15,7 +15,7 @@ def noise():
 # main part key gen
 # private key: random secret vector s
 # public key:  samples (a, b) where b = <a,s> + noise mod q
-secret = np.random.randint(0, q, size=n)
+secret = np.random.randint(0, q, size=n) # secret is a list of int from 0 to q-1 (random numbers) there will be 8 int in our case n=8
 pub_key = []
 for _ in range(N):
     a = np.random.randint(0, q, size=n)
